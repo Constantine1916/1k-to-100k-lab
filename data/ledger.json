@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title_zh": "从 $1,000 到 $100,000 实盘成长实验室",
+    "title_en": "From $1,000 to $100,000 Equity Lab",
+    "author": "Sunaiii",
+    "x_handle": "@sunaiii_lab",
+    "x_url": "https://x.com/sunaiii_lab",
+    "repo_url": "https://github.com/Constantine1916/1k-to-100k-lab",
+    "bio": "AI Agent engineer / AI Agent investor",
+    "motto_en": "Unity of knowledge and action",
+    "motto_zh": "知行合一 · 截断亏损 · 让时间与纪律复利",
+    "currency": "USD",
+    "initial_equity": 1000.00,
+    "target_equity": 100000.00
+  },
+  "records": [
+    {
+      "date": "2026-12-18",
+      "equity": 1000.00,
+      "deposit": 1000.00,
+      "status": "flat",
+      "position_zh": "空仓待机 (美元生息)",
+      "position_en": "Flat / Cash Yield",
+      "discipline": true,
+      "note_zh": "挑战正式建档启动：初始本金 $1,000 入账。无 1:2.5 以上右侧信号坚决不开仓，把空仓等待当成核心战斗力。",
+      "note_en": "Challenge initialized with $1,000 principal. Zero trades without a confirmed ≥1:2.5 R/R right-side setup. Patience is a position."
+    }
+  ]
+}
